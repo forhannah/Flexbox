@@ -1,0 +1,91 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: #0f1e2b;
+  border-top: 4px solid #00a99d;
+}
+
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding: 12px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+
+.container section {
+  display: flex;
+  aspect-ratio: 1 / 1;
+  padding: 10px;
+  background: #14304a;
+  border: 1px dashed #2a4a6a;
+  border-radius: 8px;
+}
+
+
+.cubinhos {
+  width: 26px;
+  height: 26px;
+  border-radius: 5px;
+  flex-shrink: 0; 
+}
+
+.cubinhos:nth-child(1) { background: #8ecbff; }
+.cubinhos:nth-child(2) { background: #52a8ef; }
+.cubinhos:nth-child(3) { background: #3582cc; }
+.cubinhos:nth-child(4) { background: #2860a0; }
+
+
+.cubo1 {
+  gap: 8px;
+}
+
+
+.cubo2 {
+  flex-direction: column-reverse;
+  justify-content: flex-start; 
+}
+
+.cubo3 {
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cubo4 {
+  justify-content: center;
+  align-items: center;
+}
+
+.cubo5 {
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+
+.cubo6 .cubinhos:nth-child(2) {
+  flex-grow: 1;
+}
+
+
+.cubo7 .cubinhos:nth-child(3) {
+  background: #ffffff;
+}
+
+.cubo8 {
+  flex-wrap: wrap;
+  align-content: space-between;
+}
+.cubo8 .cubinhos {
+  width: 52px;
+  height: 52px;
+}
